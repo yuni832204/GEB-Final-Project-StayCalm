@@ -15,8 +15,8 @@ A solo-developed 3D platformer game built with **Unity**. Navigate through obsta
 - ESC: Pause / Options (Volume, Camera Sensitivity, Screen Mode)
 
 
-## Demo Video
-- YouTube Demo: https://youtu.be/MJlCuhy76og
+## Video
+- YouTube link: https://youtu.be/MJlCuhy76og
 
 ## Author
 - Dongyun Lee (Solo Developer) /StudentID:5820540 
